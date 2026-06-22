@@ -1,6 +1,8 @@
 # SalesPulse — Sales Analytics Dashboard
 
-A modern, interactive sales analytics dashboard built with **Next.js 15**, **TypeScript**, **Tailwind CSS**, and **Recharts**. Visualizes sales data from a Kaggle-inspired Superstore dataset across 2022, 2023, and 2024.
+ A modern, interactive sales analytics dashboard built with **Next.js**, **TypeScript**, **Tailwind CSS**, and **Recharts**. Visualizes sales data from a Kaggle-inspired Superstore dataset across 2022, 2023, and 2024.
+
+Note: the project in this workspace uses Next.js v16 (see `package.json`). If you specifically need Next.js 15, adjust `package.json` accordingly.
 
 ---
 
@@ -89,6 +91,26 @@ npm run dev
 
 Open http://localhost:3000 — it redirects automatically to /dashboard.
 
+### Push to GitHub
+
+Create a new repository on GitHub (via the website), then push your local project:
+
+```bash
+# if repo not initialized locally
+git init
+git add .
+git commit -m "Initial commit: sales dashboard"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git push -u origin main
+```
+
+Alternatively, use GitHub CLI to create and push in one command:
+
+```bash
+gh repo create YOUR_USERNAME/sales-dashboard --public --source=. --push
+```
+
 ### Production build
 
 ```bash
@@ -112,3 +134,4 @@ Monthly data follows realistic seasonality patterns (Q4 surge, Q1 slow period).
 - CSV export for filtered data
 - Framer Motion chart transitions
 - Custom date range picker
+# sales-dashboard
